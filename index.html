@@ -166,7 +166,7 @@ footer{background:var(--dark);color:#a8a198;font-size:14px;padding:20px max(5vw,
 </div></header>
 
 <section class="strip"><div class="wrap">
- <div><b data-n="10">10</b><span>projects on GitHub</span></div>
+ <div><b data-n="11">11</b><span>projects on GitHub</span></div>
  <div><b data-n="50000">50,000</b><span>borrowers scored for default risk</span></div>
  <div><b data-n="23699">23,699</b><span>apartment listings cleaned and modeled</span></div>
  <div><b data-n="0.85" data-d="2">0.85</b><span>AUC of my credit scoring model</span></div>
@@ -176,7 +176,7 @@ footer{background:var(--dark);color:#a8a198;font-size:14px;padding:20px max(5vw,
  <h2>Projects</h2>
  <p class="lead">Each project starts with a business or research question, uses real or realistic data, and ends with a result I can defend. Click a card to open the code.</p>
  <div class="filters" role="group" aria-label="Filter projects">
-  <button type="button" data-f="all" aria-pressed="true">All 10</button>
+  <button type="button" data-f="all" aria-pressed="true">All 11</button>
   <button type="button" data-f="bi" aria-pressed="false">Power BI</button>
   <button type="button" data-f="risk" aria-pressed="false">Risk and finance</button>
   <button type="button" data-f="eco" aria-pressed="false">Econometrics</button>
@@ -230,8 +230,8 @@ const P=[
  {f:'eco',c:'Time series',t:'Tesla stock price forecasting with ARIMA',d:'Box-Jenkins ARIMA(4,1,0), diagnostics, out-of-sample test against a random walk, 2026 forecast checked against reality.',k:'8 of 11',kl:'months of 2026 inside the 95% forecast interval',g:['ARIMA','Box-Jenkins','Backtest'],img:'tesla',r:'Project-Tesla-Stock-Price-Forecasting-with-ARIMA'},
  {f:'eco',c:'Econometrics',t:'Apartment prices in Saint Petersburg',d:'Cleaning 23,699 listings, hypothesis tests and a hedonic log-price regression for valuation factors.',k:'-2.1%',kl:'price per m² for each km further from the centre',g:['Hedonic model','Data cleaning','Spearman'],img:'spb',r:'Price-analysis-of-apartment-sales-in-the-Leningrad-region'},
  {f:'ml',c:'Machine learning',t:'Bike sharing demand forecasting',d:'Hourly demand with Random Forest and gradient boosting on a time-based test split, with weather and calendar features.',k:'R² 0.87',kl:'Random Forest on 3,509 unseen hours (0.90 with boosting)',g:['scikit-learn','Random Forest','Boosting'],img:'bike',r:'Project-bike-sharing'},
- {f:'ml',c:'Machine learning',t:'Web traffic forecasting with KNN',d:'Daily users with KNN tuned by time-series cross-validation, compared with naive baselines.',k:'R² 0.90',kl:'on the hold-out period, 17% lower MAE than the seasonal naive',g:['KNN','TimeSeriesSplit','Baselines'],img:'web',r:'Project-web-traffic'}
-];
+ {f:'ml',c:'Machine learning',t:'Web traffic forecasting with KNN',d:'Daily users with KNN tuned by time-series cross-validation, compared with naive baselines.',k:'R² 0.90',kl:'on the hold-out period, 17% lower MAE than the seasonal naive',g:['KNN','TimeSeriesSplit','Baselines'],img:'web',r:'Project-web-traffic'},
+ {f:'ml',c:'Machine learning',t:'GDP forecasting for 200 countries',d:'Random Forest blended with Ridge on log scale, after removing the GNI shortcut and fixing cross-country interpolation leakage.',k:'5.0%',kl:'median forecast error on 2012-2021 test years',g:['Random Forest','Ridge','Cross-validation'],img:'gdp',r:'gdp-forecasting-ml'}];
 const grid=document.getElementById('grid');
 grid.innerHTML=P.map(p=>`<article class="card" data-f="${p.f}">
  <a class="shot" href="${G+p.r}" tabindex="-1" aria-hidden="true"><img src="images/${p.img}.jpg" alt="" loading="lazy"></a>
